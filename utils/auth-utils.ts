@@ -10,7 +10,7 @@ export const requireAuth = async () => {
   });
 
   if (!session) {
-    redirect("/landing");
+    redirect("/");
   }
 
   return session;
@@ -22,7 +22,7 @@ export const requireUnAuth = async () => {
   });
 
   if (session) {
-    redirect("/");
+    redirect("/dashboard");
   }
 
   return session;
